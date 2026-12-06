@@ -1,0 +1,29 @@
+/* Page chrome for The Last Angkringan. The game itself is painted on the canvas;
+   this only centres the stage on a dark page, offline, no web fonts. */
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #0a0e1e;
+  min-height: 100%;
+}
+#stage {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 12px 12px 20px;
+  box-sizing: border-box;
+}
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 0 60px rgba(255, 190, 90, 0.12), 0 8px 30px rgba(0, 0, 0, 0.6);
+  cursor: default;
+  background: #101736;
+}
+#hint {
+  color: #8b93b8;
+  font: 13px/1.5 Georgia, 'Times New Roman', serif;
+  text-align: center;
+  margin: 10px 0 0;
+}
